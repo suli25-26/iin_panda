@@ -1,4 +1,7 @@
 {
     "app.Home": "",
-    "app.Products": ""
+    "app.Products": "",
+    "product.add": "",
+    "product.edit": "",
+    "product.delete": ""    
 }
